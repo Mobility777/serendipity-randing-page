@@ -25,7 +25,7 @@ const Hero = () => {
           <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
             더위를 식히고
             <span className="block bg-gradient-to-r from-cyan-200 to-teal-200 bg-clip-text text-transparent">
-              자외선을 차단하다
+              자외선을rtyukilo 차단하다
             </span>
           </h1>
           
